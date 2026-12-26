@@ -1,0 +1,15 @@
+.vs/
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+out/
+build/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.tlog
+*.log
